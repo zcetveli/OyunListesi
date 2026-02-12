@@ -1,0 +1,12 @@
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\OyunListesi\OyunListesi\bin\Debug\OyunListesi.exe.config
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\OyunListesi\OyunListesi\bin\Debug\OyunListesi.exe
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\OyunListesi\OyunListesi\bin\Debug\OyunListesi.pdb
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\OyunListesi\OyunListesi\obj\Debug\OyunListesi.csproj.AssemblyReference.cache
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\OyunListesi\OyunListesi\obj\Debug\OyunListesi.Form1.resources
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\OyunListesi\OyunListesi\obj\Debug\OyunListesi.Properties.Resources.resources
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\OyunListesi\OyunListesi\obj\Debug\OyunListesi.csproj.GenerateResource.cache
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\OyunListesi\OyunListesi\obj\Debug\OyunListesi.csproj.CoreCompileInputs.cache
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\OyunListesi\OyunListesi\obj\Debug\OyunListesi.exe
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\OyunListesi\OyunListesi\obj\Debug\OyunListesi.pdb
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\OyunListesi\OyunListesi\obj\Debug\OyunListesi.exe.config
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\OyunListesi\OyunListesi\obj\Debug\OyunListesi.Form2.resources
